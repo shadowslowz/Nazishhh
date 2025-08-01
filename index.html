@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>A Quiet Regret</title>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: linear-gradient(to bottom right, #1a1a1a, #3a3a3a);
+      color: #f1f1f1;
+      font-family: 'EB Garamond', serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 700px;
+      background-color: rgba(255, 255, 255, 0.05);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+      backdrop-filter: blur(8px);
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .quote {
+      font-size: 1.9rem;
+      line-height: 1.7;
+      margin-bottom: 30px;
+    }
+
+    .emphasize {
+      color: #ffb347;
+      font-style: italic;
+    }
+
+    .footer {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 1rem;
+      color: #ccc;
+      margin-top: 20px;
+    }
+
+    .credit {
+      display: block;
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.5);
+      font-style: italic;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      .quote {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="quote">
+      I didn’t mean to feel so much.<br><br>
+      I thought it was harmless — just a passing thought, a moment of warmth.<br><br>
+      But somewhere between the smiles and silences,<br>
+      I <span class="emphasize">fell too deep</span>... and now I'm drowning in what I can’t undo.<br><br>
+      <span class="emphasize">I regret it — not because it wasn't real, but because it changed everything.</span>
+    </div>
+    <div class="footer">
+      — A mistake I made quietly.<br>
+      <span class="credit">Written by <strong>Nazishhh</strong></span>
+    </div>
+  </div>
+</body>
+</html>
